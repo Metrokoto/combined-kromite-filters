@@ -1,10 +1,10 @@
-# Combined ABP Filters
-This repository is for my personal ABP blocklist used across all of my deployments of it. 
+# Combined Kromite Filters
+This repository is for my personal Kromite blocklist used across all of my deployments of it. 
 
 Updates daily at 00:00 UTC.
 
 Subscribe via:
-``https://github.com/Metrokoto/combined-abp-filters/releases/download/latest/merged.txt``
+``https://github.com/Metrokoto/combined-kromite-filters/releases/download/latest/merged.txt``
 
 ## Update
 Due to the availability of "AdBlock Rust" from Brave now made available in Kromite, this set of lists now ***retains*** rules with uBlock Origin compatible syntax.
