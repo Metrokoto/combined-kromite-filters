@@ -28,8 +28,7 @@ foreach ($list in $json.PSObject.Properties)
     $lines = $content -split '\r?\n' | Where-Object {
         -not [string]::IsNullOrWhiteSpace($_) -and
         -not ($_ -match '^\!') -and
-        -not ($_ -match '^\[Ad') -and
-        -not ($_ -match '\$(?:[^,\s]+,)*(?:important|xhr|all|frame|doc|cname|css|denyallow|from|ghide|ehide|strict-first-party|strict-third-party|inline-script|inline-font|ipaddress|method|permissions|specifichide|shide|strict1p|strict3p|to|empty|mp4|redirect|removeparam|replace|uritransform|urlskip|popunder|script|\*|_|1p|3p)(?=,|=|$)')
+        -not ($_ -match '^\[Ad')
     }
 
     foreach ($line in $lines)
@@ -37,7 +36,7 @@ foreach ($list in $json.PSObject.Properties)
         $merged.Add($line) | Out-Null
     }
 }
-
+z
 
 Write-Host "Writing $($merged.Count) merged rules..."
 
