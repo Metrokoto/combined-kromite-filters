@@ -36,7 +36,7 @@ foreach ($list in $json.PSObject.Properties)
         $merged.Add($line) | Out-Null
     }
 }
-z
+
 
 Write-Host "Writing $($merged.Count) merged rules..."
 
