@@ -26,7 +26,10 @@ foreach ($list in $json.PSObject.Properties)
     $content = (Invoke-WebRequest -Uri $listUrl -UseBasicParsing).Content
 
     $lines = $content -split '\r?\n' | Where-Object {
-        -not [string]::IsNullOrWhiteSpace($_)
+        -not [string]::IsNullOrWhiteSpace($_) `
+            -and -not $_.StartsWith('!') `
+            -and -not $_.StartsWith('[Ad') `
+            -and -not $_.Contains('+js') `
     }
 
     foreach ($line in $lines)
