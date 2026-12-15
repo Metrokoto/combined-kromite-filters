@@ -8,5 +8,7 @@
     "Anti-paywall filters": "https://cdn.jsdelivr.net/gh/liamengland1/miscfilters@latest/antipaywall.txt",
     "Bypass Paywalls Clean filter": "https://gitflic.ru/project/magnolia1234/bypass-paywalls-clean-filters/blob/raw?file=bpc-paywall-filter.txt",
     "EasyList": "https://fanboy.co.nz/r/fanboy-ultimate.txt",
+    "EU US most used advertisement and analytics networks": "https://cdn.jsdelivr.net/gh/Kees1958/W3C_annual_most_used_survey_blocklist@latest/EU_US_MV3_most_common_ad%2Btracking_networks.txt",
+    "I Don't Care About Cookies List": "https://cdn.jsdelivr.net/gh/LanikSJ/ubo-filters@latest/filters/cookies-list.txt",
     "ph00lt0 - Blocklist": "https://cdn.jsdelivr.net/gh/ph00lt0/blocklist@latest/blocklist.txt"
 }
